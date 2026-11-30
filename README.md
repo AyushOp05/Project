@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2021-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-99-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2022-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-100-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[░░░░░░░░░░░░░░░░░░░░]` **21 / 1095 Days** (1.92%)
+`[░░░░░░░░░░░░░░░░░░░░]` **22 / 1095 Days** (2.01%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 21 Tech Byte: `Rate Limiting Algorithms`
+### 💡 Day 22 Tech Byte: `CDN & Edge Computing`
 > **Category:** `System Design`  
-> **Key Insight:** Token Bucket and Leaky Bucket regulate incoming network traffic to prevent API abuse, DDoS attacks, and resource starvation across distributed services.
+> **Key Insight:** Content Delivery Networks cache static and dynamic assets geographically closer to users, slashing latency and offloading origin web servers.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 22 (2026-12-01) | `System Design` | **CDN & Edge Computing** | Content Delivery Networks cache static and dynamic assets geographically closer to users, slashing latency and offloading origin web servers. |
 | Day 21 (2026-11-30) | `System Design` | **Rate Limiting Algorithms** | Token Bucket and Leaky Bucket regulate incoming network traffic to prevent API abuse, DDoS attacks, and resource starvation across distributed services. |
 | Day 20 (2026-11-29) | `System Design` | **Read Replicas & Replication Lag** | Offloads read queries from the primary writer node to secondary read-only replicas using asynchronous or semi-synchronous replication. |
 | Day 19 (2026-11-28) | `System Design` | **Database Sharding** | Horizontally partitions a database into smaller, faster pieces called shards across multiple database servers to overcome single-machine storage and throughput limits. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 15 (2026-11-24) | `Algorithms` | **A* Search Algorithm** | An extension of Dijkstra's algorithm that uses heuristics (f(n) = g(n) + h(n)) to intelligently guide graph search toward the goal with optimal paths. |
 | Day 14 (2026-11-23) | `Algorithms` | **KMP String Matching** | Knuth-Morris-Pratt algorithm searches for occurrences of a word within a main text in O(n + m) time using a precomputed longest prefix-suffix (LPS) array. |
 | Day 13 (2026-11-22) | `Data Structures` | **Monotonic Stack** | Maintains elements in strictly increasing or decreasing order. Essential for solving 'Next Greater Element' and largest rectangle in histogram in O(n). |
-| Day 12 (2026-11-21) | `Algorithms` | **Two-Pointer Technique** | Uses two references to traverse an array or string from opposite ends or at varying speeds, reducing quadratic O(n^2) search spaces to linear O(n). |
 
 ---
 
