@@ -2,11 +2,20 @@
   "streak_start": "2026-11-10",
   "target_days": 1095,
   "target_end_date": "2029-11-10",
-  "total_updates": 111,
-  "current_streak": 24,
-  "last_updated_utc": "2026-12-03 16:05:02 UTC",
-  "last_updated_ist": "2026-12-03 09:35:02 PM IST",
+  "total_updates": 112,
+  "current_streak": 25,
+  "last_updated_utc": "2026-12-03 18:46:39 UTC",
+  "last_updated_ist": "2026-12-04 12:16:39 AM IST",
   "history": [
+    {
+      "day": 25,
+      "date": "2026-12-04",
+      "time_utc": "2026-12-03 18:46:39 UTC",
+      "time_ist": "2026-12-04 12:16:39 AM IST",
+      "category": "System Design",
+      "topic": "Circuit Breaker Pattern",
+      "insight": "Monitors for downstream service failures. Once a threshold is tripped, calls fail fast immediately without exhausting threads, allowing failing dependencies time to recover."
+    },
     {
       "day": 24,
       "date": "2026-12-03",
