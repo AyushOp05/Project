@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2023-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-107-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2024-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-108-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[░░░░░░░░░░░░░░░░░░░░]` **23 / 1095 Days** (2.10%)
+`[░░░░░░░░░░░░░░░░░░░░]` **24 / 1095 Days** (2.19%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 23 Tech Byte: `Bloom Filters`
+### 💡 Day 24 Tech Byte: `Event-Driven Architecture`
 > **Category:** `System Design`  
-> **Key Insight:** A space-efficient probabilistic data structure that tests set membership with zero false negatives and configurable false positive probability.
+> **Key Insight:** Services communicate through state change events rather than synchronous request-response RPCs, improving fault isolation and temporal decoupling.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 24 (2026-12-03) | `System Design` | **Event-Driven Architecture** | Services communicate through state change events rather than synchronous request-response RPCs, improving fault isolation and temporal decoupling. |
 | Day 23 (2026-12-02) | `System Design` | **Bloom Filters** | A space-efficient probabilistic data structure that tests set membership with zero false negatives and configurable false positive probability. |
 | Day 22 (2026-12-01) | `System Design` | **CDN & Edge Computing** | Content Delivery Networks cache static and dynamic assets geographically closer to users, slashing latency and offloading origin web servers. |
 | Day 21 (2026-11-30) | `System Design` | **Rate Limiting Algorithms** | Token Bucket and Leaky Bucket regulate incoming network traffic to prevent API abuse, DDoS attacks, and resource starvation across distributed services. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 17 (2026-11-26) | `System Design` | **Consistent Hashing** | Distributes keys across nodes using a hash ring. When nodes are added or removed, only k/n keys need remapping on average, minimizing cache churn in distributed caches. |
 | Day 16 (2026-11-25) | `System Design` | **CAP Theorem** | In a distributed system experiencing a network partition (P), you can guarantee either Consistency (C) or Availability (A), but never both simultaneously. |
 | Day 15 (2026-11-24) | `Algorithms` | **A* Search Algorithm** | An extension of Dijkstra's algorithm that uses heuristics (f(n) = g(n) + h(n)) to intelligently guide graph search toward the goal with optimal paths. |
-| Day 14 (2026-11-23) | `Algorithms` | **KMP String Matching** | Knuth-Morris-Pratt algorithm searches for occurrences of a word within a main text in O(n + m) time using a precomputed longest prefix-suffix (LPS) array. |
 
 ---
 
