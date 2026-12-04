@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2025-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-115-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2026-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-116-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[░░░░░░░░░░░░░░░░░░░░]` **25 / 1095 Days** (2.28%)
+`[░░░░░░░░░░░░░░░░░░░░]` **26 / 1095 Days** (2.37%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 25 Tech Byte: `Circuit Breaker Pattern`
-> **Category:** `System Design`  
-> **Key Insight:** Monitors for downstream service failures. Once a threshold is tripped, calls fail fast immediately without exhausting threads, allowing failing dependencies time to recover.
+### 💡 Day 26 Tech Byte: `Virtual Memory & Paging`
+> **Category:** `Operating Systems`  
+> **Key Insight:** Translates virtual addresses to physical RAM using page tables and the Memory Management Unit (MMU). Swap space pages cold memory to disk.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 26 (2026-12-05) | `Operating Systems` | **Virtual Memory & Paging** | Translates virtual addresses to physical RAM using page tables and the Memory Management Unit (MMU). Swap space pages cold memory to disk. |
 | Day 25 (2026-12-04) | `System Design` | **Circuit Breaker Pattern** | Monitors for downstream service failures. Once a threshold is tripped, calls fail fast immediately without exhausting threads, allowing failing dependencies time to recover. |
 | Day 24 (2026-12-03) | `System Design` | **Event-Driven Architecture** | Services communicate through state change events rather than synchronous request-response RPCs, improving fault isolation and temporal decoupling. |
 | Day 23 (2026-12-02) | `System Design` | **Bloom Filters** | A space-efficient probabilistic data structure that tests set membership with zero false negatives and configurable false positive probability. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 19 (2026-11-28) | `System Design` | **Database Sharding** | Horizontally partitions a database into smaller, faster pieces called shards across multiple database servers to overcome single-machine storage and throughput limits. |
 | Day 18 (2026-11-27) | `System Design` | **Message Queues (Kafka / RabbitMQ)** | Decouples producers from consumers, provides backpressure buffering, and ensures asynchronous processing and horizontal scalability under heavy traffic spikes. |
 | Day 17 (2026-11-26) | `System Design` | **Consistent Hashing** | Distributes keys across nodes using a hash ring. When nodes are added or removed, only k/n keys need remapping on average, minimizing cache churn in distributed caches. |
-| Day 16 (2026-11-25) | `System Design` | **CAP Theorem** | In a distributed system experiencing a network partition (P), you can guarantee either Consistency (C) or Availability (A), but never both simultaneously. |
 
 ---
 
