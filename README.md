@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2026-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-120-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2027-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-121-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[░░░░░░░░░░░░░░░░░░░░]` **26 / 1095 Days** (2.37%)
+`[░░░░░░░░░░░░░░░░░░░░]` **27 / 1095 Days** (2.47%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 26 Tech Byte: `Virtual Memory & Paging`
+### 💡 Day 27 Tech Byte: `Deadlock & Coffman Conditions`
 > **Category:** `Operating Systems`  
-> **Key Insight:** Translates virtual addresses to physical RAM using page tables and the Memory Management Unit (MMU). Swap space pages cold memory to disk.
+> **Key Insight:** A deadlock requires mutual exclusion, hold and wait, no preemption, and circular wait. Breaking any one of these four conditions prevents deadlocks entirely.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 27 (2026-12-06) | `Operating Systems` | **Deadlock & Coffman Conditions** | A deadlock requires mutual exclusion, hold and wait, no preemption, and circular wait. Breaking any one of these four conditions prevents deadlocks entirely. |
 | Day 26 (2026-12-05) | `Operating Systems` | **Virtual Memory & Paging** | Translates virtual addresses to physical RAM using page tables and the Memory Management Unit (MMU). Swap space pages cold memory to disk. |
 | Day 25 (2026-12-04) | `System Design` | **Circuit Breaker Pattern** | Monitors for downstream service failures. Once a threshold is tripped, calls fail fast immediately without exhausting threads, allowing failing dependencies time to recover. |
 | Day 24 (2026-12-03) | `System Design` | **Event-Driven Architecture** | Services communicate through state change events rather than synchronous request-response RPCs, improving fault isolation and temporal decoupling. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 20 (2026-11-29) | `System Design` | **Read Replicas & Replication Lag** | Offloads read queries from the primary writer node to secondary read-only replicas using asynchronous or semi-synchronous replication. |
 | Day 19 (2026-11-28) | `System Design` | **Database Sharding** | Horizontally partitions a database into smaller, faster pieces called shards across multiple database servers to overcome single-machine storage and throughput limits. |
 | Day 18 (2026-11-27) | `System Design` | **Message Queues (Kafka / RabbitMQ)** | Decouples producers from consumers, provides backpressure buffering, and ensures asynchronous processing and horizontal scalability under heavy traffic spikes. |
-| Day 17 (2026-11-26) | `System Design` | **Consistent Hashing** | Distributes keys across nodes using a hash ring. When nodes are added or removed, only k/n keys need remapping on average, minimizing cache churn in distributed caches. |
 
 ---
 
