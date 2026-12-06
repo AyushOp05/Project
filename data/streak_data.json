@@ -2,16 +2,16 @@
   "streak_start": "2026-11-10",
   "target_days": 1095,
   "target_end_date": "2029-11-10",
-  "total_updates": 122,
+  "total_updates": 123,
   "current_streak": 27,
-  "last_updated_utc": "2026-12-05 23:09:44 UTC",
-  "last_updated_ist": "2026-12-06 04:39:44 AM IST",
+  "last_updated_utc": "2026-12-06 10:19:36 UTC",
+  "last_updated_ist": "2026-12-06 03:49:36 PM IST",
   "history": [
     {
       "day": 27,
       "date": "2026-12-06",
-      "time_utc": "2026-12-05 23:09:44 UTC",
-      "time_ist": "2026-12-06 04:39:44 AM IST",
+      "time_utc": "2026-12-06 10:19:36 UTC",
+      "time_ist": "2026-12-06 03:49:36 PM IST",
       "category": "Operating Systems",
       "topic": "Deadlock & Coffman Conditions",
       "insight": "A deadlock requires mutual exclusion, hold and wait, no preemption, and circular wait. Breaking any one of these four conditions prevents deadlocks entirely."
