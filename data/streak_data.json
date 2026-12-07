@@ -2,16 +2,16 @@
   "streak_start": "2026-11-10",
   "target_days": 1095,
   "target_end_date": "2029-11-10",
-  "total_updates": 128,
+  "total_updates": 129,
   "current_streak": 28,
-  "last_updated_utc": "2026-12-07 11:30:09 UTC",
-  "last_updated_ist": "2026-12-07 05:00:09 PM IST",
+  "last_updated_utc": "2026-12-07 17:34:44 UTC",
+  "last_updated_ist": "2026-12-07 11:04:44 PM IST",
   "history": [
     {
       "day": 28,
       "date": "2026-12-07",
-      "time_utc": "2026-12-07 11:30:09 UTC",
-      "time_ist": "2026-12-07 05:00:09 PM IST",
+      "time_utc": "2026-12-07 17:34:44 UTC",
+      "time_ist": "2026-12-07 11:04:44 PM IST",
       "category": "Concurrency",
       "topic": "Mutex vs Semaphore",
       "insight": "A Mutex provides mutual exclusion with ownership (only lock owner can unlock). A Semaphore is a signaling mechanism with an integer counter (counting vs binary)."
