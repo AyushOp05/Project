@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2028-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-129-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2029-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-130-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[█░░░░░░░░░░░░░░░░░░░]` **28 / 1095 Days** (2.56%)
+`[█░░░░░░░░░░░░░░░░░░░]` **29 / 1095 Days** (2.65%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 28 Tech Byte: `Mutex vs Semaphore`
-> **Category:** `Concurrency`  
-> **Key Insight:** A Mutex provides mutual exclusion with ownership (only lock owner can unlock). A Semaphore is a signaling mechanism with an integer counter (counting vs binary).
+### 💡 Day 29 Tech Byte: `Context Switching Overhead`
+> **Category:** `Operating Systems`  
+> **Key Insight:** Saving state (registers, program counter, stack pointer) of a running process or thread and loading another incurs CPU cache misses and TLB flushes.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 29 (2026-12-08) | `Operating Systems` | **Context Switching Overhead** | Saving state (registers, program counter, stack pointer) of a running process or thread and loading another incurs CPU cache misses and TLB flushes. |
 | Day 28 (2026-12-07) | `Concurrency` | **Mutex vs Semaphore** | A Mutex provides mutual exclusion with ownership (only lock owner can unlock). A Semaphore is a signaling mechanism with an integer counter (counting vs binary). |
 | Day 27 (2026-12-06) | `Operating Systems` | **Deadlock & Coffman Conditions** | A deadlock requires mutual exclusion, hold and wait, no preemption, and circular wait. Breaking any one of these four conditions prevents deadlocks entirely. |
 | Day 26 (2026-12-05) | `Operating Systems` | **Virtual Memory & Paging** | Translates virtual addresses to physical RAM using page tables and the Memory Management Unit (MMU). Swap space pages cold memory to disk. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 22 (2026-12-01) | `System Design` | **CDN & Edge Computing** | Content Delivery Networks cache static and dynamic assets geographically closer to users, slashing latency and offloading origin web servers. |
 | Day 21 (2026-11-30) | `System Design` | **Rate Limiting Algorithms** | Token Bucket and Leaky Bucket regulate incoming network traffic to prevent API abuse, DDoS attacks, and resource starvation across distributed services. |
 | Day 20 (2026-11-29) | `System Design` | **Read Replicas & Replication Lag** | Offloads read queries from the primary writer node to secondary read-only replicas using asynchronous or semi-synchronous replication. |
-| Day 19 (2026-11-28) | `System Design` | **Database Sharding** | Horizontally partitions a database into smaller, faster pieces called shards across multiple database servers to overcome single-machine storage and throughput limits. |
 
 ---
 
