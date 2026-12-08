@@ -2,11 +2,20 @@
   "streak_start": "2026-11-10",
   "target_days": 1095,
   "target_end_date": "2029-11-10",
-  "total_updates": 134,
-  "current_streak": 29,
-  "last_updated_utc": "2026-12-08 17:12:02 UTC",
-  "last_updated_ist": "2026-12-08 10:42:02 PM IST",
+  "total_updates": 135,
+  "current_streak": 30,
+  "last_updated_utc": "2026-12-08 21:25:01 UTC",
+  "last_updated_ist": "2026-12-09 02:55:01 AM IST",
   "history": [
+    {
+      "day": 30,
+      "date": "2026-12-09",
+      "time_utc": "2026-12-08 21:25:01 UTC",
+      "time_ist": "2026-12-09 02:55:01 AM IST",
+      "category": "Concurrency",
+      "topic": "Optimistic Concurrency Control",
+      "insight": "Transactions verify that no other transaction has modified the data before committing (e.g. using version numbers), ideal for high-throughput read-heavy workloads."
+    },
     {
       "day": 29,
       "date": "2026-12-08",
