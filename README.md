@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2030-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-138-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2031-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-139-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[█░░░░░░░░░░░░░░░░░░░]` **30 / 1095 Days** (2.74%)
+`[█░░░░░░░░░░░░░░░░░░░]` **31 / 1095 Days** (2.83%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 30 Tech Byte: `Optimistic Concurrency Control`
-> **Category:** `Concurrency`  
-> **Key Insight:** Transactions verify that no other transaction has modified the data before committing (e.g. using version numbers), ideal for high-throughput read-heavy workloads.
+### 💡 Day 31 Tech Byte: `System Calls (syscalls)`
+> **Category:** `Operating Systems`  
+> **Key Insight:** The programmatic interface through which a user space program requests services from the kernel, triggering a hardware trap and privilege level escalation.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 31 (2026-12-10) | `Operating Systems` | **System Calls (syscalls)** | The programmatic interface through which a user space program requests services from the kernel, triggering a hardware trap and privilege level escalation. |
 | Day 30 (2026-12-09) | `Concurrency` | **Optimistic Concurrency Control** | Transactions verify that no other transaction has modified the data before committing (e.g. using version numbers), ideal for high-throughput read-heavy workloads. |
 | Day 29 (2026-12-08) | `Operating Systems` | **Context Switching Overhead** | Saving state (registers, program counter, stack pointer) of a running process or thread and loading another incurs CPU cache misses and TLB flushes. |
 | Day 28 (2026-12-07) | `Concurrency` | **Mutex vs Semaphore** | A Mutex provides mutual exclusion with ownership (only lock owner can unlock). A Semaphore is a signaling mechanism with an integer counter (counting vs binary). |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 24 (2026-12-03) | `System Design` | **Event-Driven Architecture** | Services communicate through state change events rather than synchronous request-response RPCs, improving fault isolation and temporal decoupling. |
 | Day 23 (2026-12-02) | `System Design` | **Bloom Filters** | A space-efficient probabilistic data structure that tests set membership with zero false negatives and configurable false positive probability. |
 | Day 22 (2026-12-01) | `System Design` | **CDN & Edge Computing** | Content Delivery Networks cache static and dynamic assets geographically closer to users, slashing latency and offloading origin web servers. |
-| Day 21 (2026-11-30) | `System Design` | **Rate Limiting Algorithms** | Token Bucket and Leaky Bucket regulate incoming network traffic to prevent API abuse, DDoS attacks, and resource starvation across distributed services. |
 
 ---
 
