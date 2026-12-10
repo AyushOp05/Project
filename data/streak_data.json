@@ -2,16 +2,16 @@
   "streak_start": "2026-11-10",
   "target_days": 1095,
   "target_end_date": "2029-11-10",
-  "total_updates": 139,
+  "total_updates": 140,
   "current_streak": 31,
-  "last_updated_utc": "2026-12-09 19:27:34 UTC",
-  "last_updated_ist": "2026-12-10 12:57:34 AM IST",
+  "last_updated_utc": "2026-12-10 00:08:22 UTC",
+  "last_updated_ist": "2026-12-10 05:38:22 AM IST",
   "history": [
     {
       "day": 31,
       "date": "2026-12-10",
-      "time_utc": "2026-12-09 19:27:34 UTC",
-      "time_ist": "2026-12-10 12:57:34 AM IST",
+      "time_utc": "2026-12-10 00:08:22 UTC",
+      "time_ist": "2026-12-10 05:38:22 AM IST",
       "category": "Operating Systems",
       "topic": "System Calls (syscalls)",
       "insight": "The programmatic interface through which a user space program requests services from the kernel, triggering a hardware trap and privilege level escalation."
