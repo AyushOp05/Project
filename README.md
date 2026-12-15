@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2036-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-167-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2037-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-168-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[█░░░░░░░░░░░░░░░░░░░]` **36 / 1095 Days** (3.29%)
+`[█░░░░░░░░░░░░░░░░░░░]` **37 / 1095 Days** (3.38%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 36 Tech Byte: `Connection Pooling`
+### 💡 Day 37 Tech Byte: `Write-Ahead Logging (WAL)`
 > **Category:** `Databases`  
-> **Key Insight:** Maintains a cache of reusable database connections to prevent the high latency overhead of establishing new TCP handshakes and TLS sessions on every query.
+> **Key Insight:** Ensures database durability and atomicity by recording changes sequentially to an append-only log on disk before modifying the actual data pages.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 37 (2026-12-16) | `Databases` | **Write-Ahead Logging (WAL)** | Ensures database durability and atomicity by recording changes sequentially to an append-only log on disk before modifying the actual data pages. |
 | Day 36 (2026-12-15) | `Databases` | **Connection Pooling** | Maintains a cache of reusable database connections to prevent the high latency overhead of establishing new TCP handshakes and TLS sessions on every query. |
 | Day 35 (2026-12-14) | `Databases` | **ACID Properties** | Atomicity (all or nothing), Consistency (preserves invariants), Isolation (concurrent safety), Durability (persisted on disk across crashes). |
 | Day 34 (2026-12-13) | `Databases` | **Database Indexing** | Indexes speed up data retrieval at the cost of slower writes and additional disk space. Clustered indexes dictate the physical row order on disk. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 30 (2026-12-09) | `Concurrency` | **Optimistic Concurrency Control** | Transactions verify that no other transaction has modified the data before committing (e.g. using version numbers), ideal for high-throughput read-heavy workloads. |
 | Day 29 (2026-12-08) | `Operating Systems` | **Context Switching Overhead** | Saving state (registers, program counter, stack pointer) of a running process or thread and loading another incurs CPU cache misses and TLB flushes. |
 | Day 28 (2026-12-07) | `Concurrency` | **Mutex vs Semaphore** | A Mutex provides mutual exclusion with ownership (only lock owner can unlock). A Semaphore is a signaling mechanism with an integer counter (counting vs binary). |
-| Day 27 (2026-12-06) | `Operating Systems` | **Deadlock & Coffman Conditions** | A deadlock requires mutual exclusion, hold and wait, no preemption, and circular wait. Breaking any one of these four conditions prevents deadlocks entirely. |
 
 ---
 
