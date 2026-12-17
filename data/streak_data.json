@@ -2,16 +2,16 @@
   "streak_start": "2026-11-10",
   "target_days": 1095,
   "target_end_date": "2029-11-10",
-  "total_updates": 179,
+  "total_updates": 180,
   "current_streak": 38,
-  "last_updated_utc": "2026-12-17 11:55:35 UTC",
-  "last_updated_ist": "2026-12-17 05:25:35 PM IST",
+  "last_updated_utc": "2026-12-17 15:50:26 UTC",
+  "last_updated_ist": "2026-12-17 09:20:26 PM IST",
   "history": [
     {
       "day": 38,
       "date": "2026-12-17",
-      "time_utc": "2026-12-17 11:55:35 UTC",
-      "time_ist": "2026-12-17 05:25:35 PM IST",
+      "time_utc": "2026-12-17 15:50:26 UTC",
+      "time_ist": "2026-12-17 09:20:26 PM IST",
       "category": "Networking",
       "topic": "TCP 3-Way Handshake",
       "insight": "Establishes reliable connections via SYN -> SYN-ACK -> ACK. Connection teardown uses FIN -> ACK sequences from both sides."
