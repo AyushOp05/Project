@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2039-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-186-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2040-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-187-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[█░░░░░░░░░░░░░░░░░░░]` **39 / 1095 Days** (3.56%)
+`[█░░░░░░░░░░░░░░░░░░░]` **40 / 1095 Days** (3.65%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 39 Tech Byte: `DNS Resolution Hierarchy`
-> **Category:** `Networking`  
-> **Key Insight:** Resolves domain names via Recursive Resolvers -> Root Servers -> TLD Servers -> Authoritative Name Servers, heavily cached at each stage.
+### 💡 Day 40 Tech Byte: `HTTPS & TLS 1.3 Handshake`
+> **Category:** `Security`  
+> **Key Insight:** Uses asymmetric cryptography (ECDHE) for ephemeral key exchange and authentication, then switches to symmetric cipher (AES-GCM/ChaCha20) for session data in 1 RTT.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 40 (2026-12-19) | `Security` | **HTTPS & TLS 1.3 Handshake** | Uses asymmetric cryptography (ECDHE) for ephemeral key exchange and authentication, then switches to symmetric cipher (AES-GCM/ChaCha20) for session data in 1 RTT. |
 | Day 39 (2026-12-18) | `Networking` | **DNS Resolution Hierarchy** | Resolves domain names via Recursive Resolvers -> Root Servers -> TLD Servers -> Authoritative Name Servers, heavily cached at each stage. |
 | Day 38 (2026-12-17) | `Networking` | **TCP 3-Way Handshake** | Establishes reliable connections via SYN -> SYN-ACK -> ACK. Connection teardown uses FIN -> ACK sequences from both sides. |
 | Day 37 (2026-12-16) | `Databases` | **Write-Ahead Logging (WAL)** | Ensures database durability and atomicity by recording changes sequentially to an append-only log on disk before modifying the actual data pages. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 33 (2026-12-12) | `Databases` | **B-Tree vs LSM-Tree** | B-Trees optimize for fast random reads via in-place updates. LSM-Trees (Log-Structured Merge) append writes sequentially, optimizing for high-volume write throughput. |
 | Day 32 (2026-12-11) | `Concurrency` | **Race Conditions & Atomic Operations** | Occurs when concurrent execution outcomes depend on non-deterministic interleaving. Atomic CPU instructions (e.g., CAS - Compare-And-Swap) resolve races lock-free. |
 | Day 31 (2026-12-10) | `Operating Systems` | **System Calls (syscalls)** | The programmatic interface through which a user space program requests services from the kernel, triggering a hardware trap and privilege level escalation. |
-| Day 30 (2026-12-09) | `Concurrency` | **Optimistic Concurrency Control** | Transactions verify that no other transaction has modified the data before committing (e.g. using version numbers), ideal for high-throughput read-heavy workloads. |
 
 ---
 

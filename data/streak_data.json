@@ -2,11 +2,20 @@
   "streak_start": "2026-11-10",
   "target_days": 1095,
   "target_end_date": "2029-11-10",
-  "total_updates": 186,
-  "current_streak": 39,
-  "last_updated_utc": "2026-12-18 18:23:33 UTC",
-  "last_updated_ist": "2026-12-18 11:53:33 PM IST",
+  "total_updates": 187,
+  "current_streak": 40,
+  "last_updated_utc": "2026-12-18 21:05:34 UTC",
+  "last_updated_ist": "2026-12-19 02:35:34 AM IST",
   "history": [
+    {
+      "day": 40,
+      "date": "2026-12-19",
+      "time_utc": "2026-12-18 21:05:34 UTC",
+      "time_ist": "2026-12-19 02:35:34 AM IST",
+      "category": "Security",
+      "topic": "HTTPS & TLS 1.3 Handshake",
+      "insight": "Uses asymmetric cryptography (ECDHE) for ephemeral key exchange and authentication, then switches to symmetric cipher (AES-GCM/ChaCha20) for session data in 1 RTT."
+    },
     {
       "day": 39,
       "date": "2026-12-18",
