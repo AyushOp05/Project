@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2041-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-196-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2042-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-197-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[█░░░░░░░░░░░░░░░░░░░]` **41 / 1095 Days** (3.74%)
+`[█░░░░░░░░░░░░░░░░░░░]` **42 / 1095 Days** (3.84%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 41 Tech Byte: `Cross-Site Scripting (XSS)`
+### 💡 Day 42 Tech Byte: `SQL Injection Prevention`
 > **Category:** `Security`  
-> **Key Insight:** Malicious scripts are injected into benign websites. Prevented by strict Content Security Policy (CSP), contextual output escaping, and HttpOnly cookies.
+> **Key Insight:** Always use parameterized queries and prepared statements rather than raw string concatenation. This ensures inputs are treated strictly as data literals, never executable code.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 42 (2026-12-21) | `Security` | **SQL Injection Prevention** | Always use parameterized queries and prepared statements rather than raw string concatenation. This ensures inputs are treated strictly as data literals, never executable code. |
 | Day 41 (2026-12-20) | `Security` | **Cross-Site Scripting (XSS)** | Malicious scripts are injected into benign websites. Prevented by strict Content Security Policy (CSP), contextual output escaping, and HttpOnly cookies. |
 | Day 40 (2026-12-19) | `Security` | **HTTPS & TLS 1.3 Handshake** | Uses asymmetric cryptography (ECDHE) for ephemeral key exchange and authentication, then switches to symmetric cipher (AES-GCM/ChaCha20) for session data in 1 RTT. |
 | Day 39 (2026-12-18) | `Networking` | **DNS Resolution Hierarchy** | Resolves domain names via Recursive Resolvers -> Root Servers -> TLD Servers -> Authoritative Name Servers, heavily cached at each stage. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 35 (2026-12-14) | `Databases` | **ACID Properties** | Atomicity (all or nothing), Consistency (preserves invariants), Isolation (concurrent safety), Durability (persisted on disk across crashes). |
 | Day 34 (2026-12-13) | `Databases` | **Database Indexing** | Indexes speed up data retrieval at the cost of slower writes and additional disk space. Clustered indexes dictate the physical row order on disk. |
 | Day 33 (2026-12-12) | `Databases` | **B-Tree vs LSM-Tree** | B-Trees optimize for fast random reads via in-place updates. LSM-Trees (Log-Structured Merge) append writes sequentially, optimizing for high-volume write throughput. |
-| Day 32 (2026-12-11) | `Concurrency` | **Race Conditions & Atomic Operations** | Occurs when concurrent execution outcomes depend on non-deterministic interleaving. Atomic CPU instructions (e.g., CAS - Compare-And-Swap) resolve races lock-free. |
 
 ---
 
