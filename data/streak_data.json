@@ -2,16 +2,16 @@
   "streak_start": "2026-11-10",
   "target_days": 1095,
   "target_end_date": "2029-11-10",
-  "total_updates": 192,
+  "total_updates": 193,
   "current_streak": 41,
-  "last_updated_utc": "2026-12-19 20:13:03 UTC",
-  "last_updated_ist": "2026-12-20 01:43:03 AM IST",
+  "last_updated_utc": "2026-12-20 08:06:11 UTC",
+  "last_updated_ist": "2026-12-20 01:36:11 PM IST",
   "history": [
     {
       "day": 41,
       "date": "2026-12-20",
-      "time_utc": "2026-12-19 20:13:03 UTC",
-      "time_ist": "2026-12-20 01:43:03 AM IST",
+      "time_utc": "2026-12-20 08:06:11 UTC",
+      "time_ist": "2026-12-20 01:36:11 PM IST",
       "category": "Security",
       "topic": "Cross-Site Scripting (XSS)",
       "insight": "Malicious scripts are injected into benign websites. Prevented by strict Content Security Policy (CSP), contextual output escaping, and HttpOnly cookies."
