@@ -2,16 +2,16 @@
   "streak_start": "2026-11-10",
   "target_days": 1095,
   "target_end_date": "2029-11-10",
-  "total_updates": 197,
+  "total_updates": 198,
   "current_streak": 42,
-  "last_updated_utc": "2026-12-20 20:33:25 UTC",
-  "last_updated_ist": "2026-12-21 02:03:25 AM IST",
+  "last_updated_utc": "2026-12-21 08:51:17 UTC",
+  "last_updated_ist": "2026-12-21 02:21:17 PM IST",
   "history": [
     {
       "day": 42,
       "date": "2026-12-21",
-      "time_utc": "2026-12-20 20:33:25 UTC",
-      "time_ist": "2026-12-21 02:03:25 AM IST",
+      "time_utc": "2026-12-21 08:51:17 UTC",
+      "time_ist": "2026-12-21 02:21:17 PM IST",
       "category": "Security",
       "topic": "SQL Injection Prevention",
       "insight": "Always use parameterized queries and prepared statements rather than raw string concatenation. This ensures inputs are treated strictly as data literals, never executable code."
