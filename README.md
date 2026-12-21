@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2042-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-199-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2043-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-200-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[█░░░░░░░░░░░░░░░░░░░]` **42 / 1095 Days** (3.84%)
+`[█░░░░░░░░░░░░░░░░░░░]` **43 / 1095 Days** (3.93%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 42 Tech Byte: `SQL Injection Prevention`
-> **Category:** `Security`  
-> **Key Insight:** Always use parameterized queries and prepared statements rather than raw string concatenation. This ensures inputs are treated strictly as data literals, never executable code.
+### 💡 Day 43 Tech Byte: `HTTP/2 vs HTTP/3 (QUIC)`
+> **Category:** `Networking`  
+> **Key Insight:** HTTP/2 introduced binary multiplexing over single TCP streams. HTTP/3 replaces TCP with UDP-based QUIC, eliminating head-of-line blocking on packet loss.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 43 (2026-12-22) | `Networking` | **HTTP/2 vs HTTP/3 (QUIC)** | HTTP/2 introduced binary multiplexing over single TCP streams. HTTP/3 replaces TCP with UDP-based QUIC, eliminating head-of-line blocking on packet loss. |
 | Day 42 (2026-12-21) | `Security` | **SQL Injection Prevention** | Always use parameterized queries and prepared statements rather than raw string concatenation. This ensures inputs are treated strictly as data literals, never executable code. |
 | Day 41 (2026-12-20) | `Security` | **Cross-Site Scripting (XSS)** | Malicious scripts are injected into benign websites. Prevented by strict Content Security Policy (CSP), contextual output escaping, and HttpOnly cookies. |
 | Day 40 (2026-12-19) | `Security` | **HTTPS & TLS 1.3 Handshake** | Uses asymmetric cryptography (ECDHE) for ephemeral key exchange and authentication, then switches to symmetric cipher (AES-GCM/ChaCha20) for session data in 1 RTT. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 36 (2026-12-15) | `Databases` | **Connection Pooling** | Maintains a cache of reusable database connections to prevent the high latency overhead of establishing new TCP handshakes and TLS sessions on every query. |
 | Day 35 (2026-12-14) | `Databases` | **ACID Properties** | Atomicity (all or nothing), Consistency (preserves invariants), Isolation (concurrent safety), Durability (persisted on disk across crashes). |
 | Day 34 (2026-12-13) | `Databases` | **Database Indexing** | Indexes speed up data retrieval at the cost of slower writes and additional disk space. Clustered indexes dictate the physical row order on disk. |
-| Day 33 (2026-12-12) | `Databases` | **B-Tree vs LSM-Tree** | B-Trees optimize for fast random reads via in-place updates. LSM-Trees (Log-Structured Merge) append writes sequentially, optimizing for high-volume write throughput. |
 
 ---
 
