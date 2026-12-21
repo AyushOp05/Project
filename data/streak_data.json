@@ -2,16 +2,16 @@
   "streak_start": "2026-11-10",
   "target_days": 1095,
   "target_end_date": "2029-11-10",
-  "total_updates": 201,
+  "total_updates": 202,
   "current_streak": 43,
-  "last_updated_utc": "2026-12-21 21:50:56 UTC",
-  "last_updated_ist": "2026-12-22 03:20:56 AM IST",
+  "last_updated_utc": "2026-12-21 23:31:51 UTC",
+  "last_updated_ist": "2026-12-22 05:01:51 AM IST",
   "history": [
     {
       "day": 43,
       "date": "2026-12-22",
-      "time_utc": "2026-12-21 21:50:56 UTC",
-      "time_ist": "2026-12-22 03:20:56 AM IST",
+      "time_utc": "2026-12-21 23:31:51 UTC",
+      "time_ist": "2026-12-22 05:01:51 AM IST",
       "category": "Networking",
       "topic": "HTTP/2 vs HTTP/3 (QUIC)",
       "insight": "HTTP/2 introduced binary multiplexing over single TCP streams. HTTP/3 replaces TCP with UDP-based QUIC, eliminating head-of-line blocking on packet loss."
