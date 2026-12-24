@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2045-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-215-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2046-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-216-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[█░░░░░░░░░░░░░░░░░░░]` **45 / 1095 Days** (4.11%)
+`[█░░░░░░░░░░░░░░░░░░░]` **46 / 1095 Days** (4.20%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 45 Tech Byte: `Generators & Yield`
+### 💡 Day 46 Tech Byte: `GIL (Global Interpreter Lock)`
 > **Category:** `Python`  
-> **Key Insight:** Generators produce items lazily on demand rather than storing entire sequences in memory, turning quadratic space O(n) iterations into constant O(1) streaming.
+> **Key Insight:** A mutex in CPython that protects access to Python objects, preventing multiple native threads from executing Python bytecodes concurrently on multi-core CPUs.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 46 (2026-12-25) | `Python` | **GIL (Global Interpreter Lock)** | A mutex in CPython that protects access to Python objects, preventing multiple native threads from executing Python bytecodes concurrently on multi-core CPUs. |
 | Day 45 (2026-12-24) | `Python` | **Generators & Yield** | Generators produce items lazily on demand rather than storing entire sequences in memory, turning quadratic space O(n) iterations into constant O(1) streaming. |
 | Day 44 (2026-12-23) | `Clean Code` | **SOLID Principles** | Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion form the bedrock of maintainable object-oriented software. |
 | Day 43 (2026-12-22) | `Networking` | **HTTP/2 vs HTTP/3 (QUIC)** | HTTP/2 introduced binary multiplexing over single TCP streams. HTTP/3 replaces TCP with UDP-based QUIC, eliminating head-of-line blocking on packet loss. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 39 (2026-12-18) | `Networking` | **DNS Resolution Hierarchy** | Resolves domain names via Recursive Resolvers -> Root Servers -> TLD Servers -> Authoritative Name Servers, heavily cached at each stage. |
 | Day 38 (2026-12-17) | `Networking` | **TCP 3-Way Handshake** | Establishes reliable connections via SYN -> SYN-ACK -> ACK. Connection teardown uses FIN -> ACK sequences from both sides. |
 | Day 37 (2026-12-16) | `Databases` | **Write-Ahead Logging (WAL)** | Ensures database durability and atomicity by recording changes sequentially to an append-only log on disk before modifying the actual data pages. |
-| Day 36 (2026-12-15) | `Databases` | **Connection Pooling** | Maintains a cache of reusable database connections to prevent the high latency overhead of establishing new TCP handshakes and TLS sessions on every query. |
 
 ---
 
