@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2046-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-220-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2047-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-221-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[█░░░░░░░░░░░░░░░░░░░]` **46 / 1095 Days** (4.20%)
+`[█░░░░░░░░░░░░░░░░░░░]` **47 / 1095 Days** (4.29%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 46 Tech Byte: `GIL (Global Interpreter Lock)`
-> **Category:** `Python`  
-> **Key Insight:** A mutex in CPython that protects access to Python objects, preventing multiple native threads from executing Python bytecodes concurrently on multi-core CPUs.
+### 💡 Day 47 Tech Byte: `Atomic Commits & Conventional Commits`
+> **Category:** `Git`  
+> **Key Insight:** Each commit should represent a single logical, self-contained change with clear prefixes (feat, fix, chore, docs), facilitating automated changelogs and git bisect debugging.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 47 (2026-12-26) | `Git` | **Atomic Commits & Conventional Commits** | Each commit should represent a single logical, self-contained change with clear prefixes (feat, fix, chore, docs), facilitating automated changelogs and git bisect debugging. |
 | Day 46 (2026-12-25) | `Python` | **GIL (Global Interpreter Lock)** | A mutex in CPython that protects access to Python objects, preventing multiple native threads from executing Python bytecodes concurrently on multi-core CPUs. |
 | Day 45 (2026-12-24) | `Python` | **Generators & Yield** | Generators produce items lazily on demand rather than storing entire sequences in memory, turning quadratic space O(n) iterations into constant O(1) streaming. |
 | Day 44 (2026-12-23) | `Clean Code` | **SOLID Principles** | Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion form the bedrock of maintainable object-oriented software. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 40 (2026-12-19) | `Security` | **HTTPS & TLS 1.3 Handshake** | Uses asymmetric cryptography (ECDHE) for ephemeral key exchange and authentication, then switches to symmetric cipher (AES-GCM/ChaCha20) for session data in 1 RTT. |
 | Day 39 (2026-12-18) | `Networking` | **DNS Resolution Hierarchy** | Resolves domain names via Recursive Resolvers -> Root Servers -> TLD Servers -> Authoritative Name Servers, heavily cached at each stage. |
 | Day 38 (2026-12-17) | `Networking` | **TCP 3-Way Handshake** | Establishes reliable connections via SYN -> SYN-ACK -> ACK. Connection teardown uses FIN -> ACK sequences from both sides. |
-| Day 37 (2026-12-16) | `Databases` | **Write-Ahead Logging (WAL)** | Ensures database durability and atomicity by recording changes sequentially to an append-only log on disk before modifying the actual data pages. |
 
 ---
 
