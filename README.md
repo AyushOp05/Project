@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2047-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-226-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2048-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-227-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[█░░░░░░░░░░░░░░░░░░░]` **47 / 1095 Days** (4.29%)
+`[█░░░░░░░░░░░░░░░░░░░]` **48 / 1095 Days** (4.38%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 47 Tech Byte: `Atomic Commits & Conventional Commits`
-> **Category:** `Git`  
-> **Key Insight:** Each commit should represent a single logical, self-contained change with clear prefixes (feat, fix, chore, docs), facilitating automated changelogs and git bisect debugging.
+### 💡 Day 48 Tech Byte: `Zero-Downtime Deployments`
+> **Category:** `DevOps`  
+> **Key Insight:** Blue-Green and Canary deployment strategies route traffic progressively to new application versions, allowing instant rollbacks without service interruption.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 48 (2026-12-27) | `DevOps` | **Zero-Downtime Deployments** | Blue-Green and Canary deployment strategies route traffic progressively to new application versions, allowing instant rollbacks without service interruption. |
 | Day 47 (2026-12-26) | `Git` | **Atomic Commits & Conventional Commits** | Each commit should represent a single logical, self-contained change with clear prefixes (feat, fix, chore, docs), facilitating automated changelogs and git bisect debugging. |
 | Day 46 (2026-12-25) | `Python` | **GIL (Global Interpreter Lock)** | A mutex in CPython that protects access to Python objects, preventing multiple native threads from executing Python bytecodes concurrently on multi-core CPUs. |
 | Day 45 (2026-12-24) | `Python` | **Generators & Yield** | Generators produce items lazily on demand rather than storing entire sequences in memory, turning quadratic space O(n) iterations into constant O(1) streaming. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 41 (2026-12-20) | `Security` | **Cross-Site Scripting (XSS)** | Malicious scripts are injected into benign websites. Prevented by strict Content Security Policy (CSP), contextual output escaping, and HttpOnly cookies. |
 | Day 40 (2026-12-19) | `Security` | **HTTPS & TLS 1.3 Handshake** | Uses asymmetric cryptography (ECDHE) for ephemeral key exchange and authentication, then switches to symmetric cipher (AES-GCM/ChaCha20) for session data in 1 RTT. |
 | Day 39 (2026-12-18) | `Networking` | **DNS Resolution Hierarchy** | Resolves domain names via Recursive Resolvers -> Root Servers -> TLD Servers -> Authoritative Name Servers, heavily cached at each stage. |
-| Day 38 (2026-12-17) | `Networking` | **TCP 3-Way Handshake** | Establishes reliable connections via SYN -> SYN-ACK -> ACK. Connection teardown uses FIN -> ACK sequences from both sides. |
 
 ---
 
