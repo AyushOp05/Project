@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2050-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-240-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2051-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-241-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[█░░░░░░░░░░░░░░░░░░░]` **50 / 1095 Days** (4.57%)
+`[█░░░░░░░░░░░░░░░░░░░]` **51 / 1095 Days** (4.66%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 50 Tech Byte: `Dijkstra's Algorithm`
-> **Category:** `Algorithms`  
-> **Key Insight:** Finds the single-source shortest path in weighted graphs with non-negative edges using a min-heap in O((V + E) log V) time.
+### 💡 Day 51 Tech Byte: `Trie (Prefix Tree)`
+> **Category:** `Data Structures`  
+> **Key Insight:** A tree-like data structure used for efficient retrieval of keys in a dataset of strings, ideal for autocomplete and spell-checkers with O(L) lookup where L is word length.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 51 (2026-12-30) | `Data Structures` | **Trie (Prefix Tree)** | A tree-like data structure used for efficient retrieval of keys in a dataset of strings, ideal for autocomplete and spell-checkers with O(L) lookup where L is word length. |
 | Day 50 (2026-12-29) | `Algorithms` | **Dijkstra's Algorithm** | Finds the single-source shortest path in weighted graphs with non-negative edges using a min-heap in O((V + E) log V) time. |
 | Day 49 (2026-12-28) | `Data Structures` | **Hash Maps** | Hash maps achieve average O(1) time complexity by mapping keys to bucket indices using a hash function. Collision resolution commonly uses chaining or open addressing (linear/quadratic probing). |
 | Day 48 (2026-12-27) | `DevOps` | **Zero-Downtime Deployments** | Blue-Green and Canary deployment strategies route traffic progressively to new application versions, allowing instant rollbacks without service interruption. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 44 (2026-12-23) | `Clean Code` | **SOLID Principles** | Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion form the bedrock of maintainable object-oriented software. |
 | Day 43 (2026-12-22) | `Networking` | **HTTP/2 vs HTTP/3 (QUIC)** | HTTP/2 introduced binary multiplexing over single TCP streams. HTTP/3 replaces TCP with UDP-based QUIC, eliminating head-of-line blocking on packet loss. |
 | Day 42 (2026-12-21) | `Security` | **SQL Injection Prevention** | Always use parameterized queries and prepared statements rather than raw string concatenation. This ensures inputs are treated strictly as data literals, never executable code. |
-| Day 41 (2026-12-20) | `Security` | **Cross-Site Scripting (XSS)** | Malicious scripts are injected into benign websites. Prevented by strict Content Security Policy (CSP), contextual output escaping, and HttpOnly cookies. |
 
 ---
 
