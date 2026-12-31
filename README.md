@@ -1,8 +1,8 @@
 # 🔥 3-Year GitHub Contribution Streak & Dev Vault
 
 [![3-Year Streak Goal](https://img.shields.io/badge/Goal-3%20Years%20(1095%20Days)-blueviolet?style=for-the-badge&logo=target)](https://github.com/AyushOp05/daily-streak)
-[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2052-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
-[![Total Pushes](https://img.shields.io/badge/Pushes-250-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
+[![Streak Days](https://img.shields.io/badge/Current%20Streak-Day%2053-orange?style=for-the-badge&logo=fire)](https://github.com/AyushOp05/daily-streak)
+[![Total Pushes](https://img.shields.io/badge/Pushes-251-brightgreen?style=for-the-badge&logo=github)](https://github.com/AyushOp05/daily-streak)
 [![Workflow Status](https://github.com/AyushOp05/daily-streak/actions/workflows/streak.yml/badge.svg)](https://github.com/AyushOp05/daily-streak/actions)
 
 Welcome to the **3-Year Unbroken GitHub Streak Tracker** of [@AyushOp05](https://github.com/AyushOp05)!  
@@ -11,7 +11,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 ---
 
 ### ⏳ 3-Year Progress Tracker
-`[█░░░░░░░░░░░░░░░░░░░]` **52 / 1095 Days** (4.75%)
+`[█░░░░░░░░░░░░░░░░░░░]` **53 / 1095 Days** (4.84%)
 
 | Target Goal | Start Date | Target Completion Date | Status |
 | :--- | :--- | :--- | :--- |
@@ -29,9 +29,9 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 ---
 
-### 💡 Day 52 Tech Byte: `Binary Search`
-> **Category:** `Algorithms`  
-> **Key Insight:** Divides the search interval in half repeatedly on sorted collections, running in logarithmic time O(log n). Always watch out for integer overflow: use mid = low + (high - low) // 2.
+### 💡 Day 53 Tech Byte: `Segment Tree`
+> **Category:** `Data Structures`  
+> **Key Insight:** A tree data structure for storing intervals or segments, allowing querying range sum/min/max and point/range updates in O(log n) time.
 
 ---
 
@@ -39,6 +39,7 @@ This project is engineered to publish daily computer science concepts, algorithm
 
 | Day & Date | Category | Topic | Insight |
 | :--- | :--- | :--- | :--- |
+| Day 53 (2027-01-01) | `Data Structures` | **Segment Tree** | A tree data structure for storing intervals or segments, allowing querying range sum/min/max and point/range updates in O(log n) time. |
 | Day 52 (2026-12-31) | `Algorithms` | **Binary Search** | Divides the search interval in half repeatedly on sorted collections, running in logarithmic time O(log n). Always watch out for integer overflow: use mid = low + (high - low) // 2. |
 | Day 51 (2026-12-30) | `Data Structures` | **Trie (Prefix Tree)** | A tree-like data structure used for efficient retrieval of keys in a dataset of strings, ideal for autocomplete and spell-checkers with O(L) lookup where L is word length. |
 | Day 50 (2026-12-29) | `Algorithms` | **Dijkstra's Algorithm** | Finds the single-source shortest path in weighted graphs with non-negative edges using a min-heap in O((V + E) log V) time. |
@@ -48,7 +49,6 @@ This project is engineered to publish daily computer science concepts, algorithm
 | Day 46 (2026-12-25) | `Python` | **GIL (Global Interpreter Lock)** | A mutex in CPython that protects access to Python objects, preventing multiple native threads from executing Python bytecodes concurrently on multi-core CPUs. |
 | Day 45 (2026-12-24) | `Python` | **Generators & Yield** | Generators produce items lazily on demand rather than storing entire sequences in memory, turning quadratic space O(n) iterations into constant O(1) streaming. |
 | Day 44 (2026-12-23) | `Clean Code` | **SOLID Principles** | Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion form the bedrock of maintainable object-oriented software. |
-| Day 43 (2026-12-22) | `Networking` | **HTTP/2 vs HTTP/3 (QUIC)** | HTTP/2 introduced binary multiplexing over single TCP streams. HTTP/3 replaces TCP with UDP-based QUIC, eliminating head-of-line blocking on packet loss. |
 
 ---
 
