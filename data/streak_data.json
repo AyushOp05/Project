@@ -2,11 +2,20 @@
   "streak_start": "2026-11-10",
   "target_days": 1095,
   "target_end_date": "2029-11-10",
-  "total_updates": 255,
-  "current_streak": 53,
-  "last_updated_utc": "2027-01-01 17:29:21 UTC",
-  "last_updated_ist": "2027-01-01 10:59:21 PM IST",
+  "total_updates": 256,
+  "current_streak": 54,
+  "last_updated_utc": "2027-01-01 21:00:07 UTC",
+  "last_updated_ist": "2027-01-02 02:30:07 AM IST",
   "history": [
+    {
+      "day": 54,
+      "date": "2027-01-02",
+      "time_utc": "2027-01-01 21:00:07 UTC",
+      "time_ist": "2027-01-02 02:30:07 AM IST",
+      "category": "Algorithms",
+      "topic": "Dynamic Programming",
+      "insight": "Solves complex problems by breaking them into overlapping subproblems with optimal substructure. Memoization (top-down) and tabulation (bottom-up) eliminate redundant computation."
+    },
     {
       "day": 53,
       "date": "2027-01-01",
@@ -447,15 +456,6 @@
       "category": "Data Structures",
       "topic": "Segment Tree",
       "insight": "A tree data structure for storing intervals or segments, allowing querying range sum/min/max and point/range updates in O(log n) time."
-    },
-    {
-      "day": 4,
-      "date": "2026-11-13",
-      "time_utc": "2026-11-13 17:14:42 UTC",
-      "time_ist": "2026-11-13 10:44:42 PM IST",
-      "category": "Algorithms",
-      "topic": "Binary Search",
-      "insight": "Divides the search interval in half repeatedly on sorted collections, running in logarithmic time O(log n). Always watch out for integer overflow: use mid = low + (high - low) // 2."
     }
   ]
 }
